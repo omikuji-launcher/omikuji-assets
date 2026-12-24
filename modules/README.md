@@ -28,7 +28,9 @@ rustup target add wasm32-unknown-unknown
 cargo build --release --target wasm32-unknown-unknown
 ```
 
-To try the modules in Omikuji run `scripts/serve-assets.sh` from the [omikuji](https://github.com/omikuji-launcher/omikuji) repo. It builds them and serves this repo locally
+To try the modules in Omikuji run `scripts/serve-assets.sh`. It builds them and serves this repo locally so any installed Omikuji can use it. It also builds `shmwrap` which needs `mingw-w64` and the `x86_64-pc-windows-gnu` target
+
+To build against a local contract pass the path of the [omikuji](https://github.com/omikuji-launcher/omikuji) repo: `scripts/serve-assets.sh ../omikuji`
 
 CI checks these:
 

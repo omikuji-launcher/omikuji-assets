@@ -8,6 +8,8 @@ What [Omikuji](https://github.com/omikuji-launcher/omikuji) downloads at runtime
 | [`modules/`](modules/README.md) | the publishers' logic. Rust only and compiled to WASM |
 | `tools/` | helpers for games (e.g. `shmwrap` for Silver Palace) |
 | `runtime/` | runtime tools (e.g. Epic Games' dummy) |
+| `scripts/` | various scripts (e.g. server-assets, squircle icons, etc.) |
+
 
 ## The dist branch
 
