@@ -28,13 +28,10 @@ else
     build_modules
 fi
 
-(cd "$ROOT/tools/shmwrap" && cargo build --release --target x86_64-pc-windows-gnu)
-
 rm -rf "$OUT"
-mkdir -p "$OUT/modules" "$OUT/tools"
+mkdir -p "$OUT/modules"
 cp -r "$ROOT/gacha" "$ROOT/runtime" "$OUT/"
 cp "$ROOT"/modules/target/wasm32-unknown-unknown/release/*.wasm "$OUT/modules/"
-cp "$ROOT/tools/shmwrap/target/x86_64-pc-windows-gnu/release/shmwrap.exe" "$OUT/tools/"
 
 LOCAL="fetch_url = \"http://127.0.0.1:$PORT\""
 SETTINGS="${OMIKUJI_ROOT:-${XDG_CONFIG_HOME:-$HOME/.config}/omikuji}/settings.toml"

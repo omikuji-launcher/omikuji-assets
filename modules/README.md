@@ -9,6 +9,7 @@ A module holds the logic of one publisher: its api, its file formats and how its
 | `hoyo` | Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd, Petit Planet |
 | `kuro` | Wuthering Waves, Punishing: Gray Raven |
 | `manjuu` | Azur Promilia (China, TW/HK/MO, Bilibili) |
+| `stove` | Chaos Zero Nightmare |
 | `sunborn` | Girls' Frontline 2: Exilium |
 | `yostar` | Arknights (Global, Japan, Korea), Stella Sora, Azur Promilia (Japan) |
 
@@ -28,7 +29,7 @@ rustup target add wasm32-unknown-unknown
 cargo build --release --target wasm32-unknown-unknown
 ```
 
-To try the modules in Omikuji run `scripts/serve-assets.sh`. It builds them and serves this repo locally so any installed Omikuji can use it. It also builds `shmwrap` which needs `mingw-w64` and the `x86_64-pc-windows-gnu` target
+To try the modules in Omikuji run `scripts/serve-assets.sh`. It builds them and serves this repo locally so any installed Omikuji can use it.
 
 To build against a local contract pass the path of the [omikuji](https://github.com/omikuji-launcher/omikuji) repo: `scripts/serve-assets.sh ../omikuji`
 

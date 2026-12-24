@@ -70,6 +70,6 @@ label = "120 FPS"
 
 [options.companion]
 name = "hsrfps"
-repo = "https://github.com/reakjra/hsrfps"
+repo = "https://github.com/omikuji-launcher/omikuji-companions"
 exe = "hsrfps.exe"
 when = "before"

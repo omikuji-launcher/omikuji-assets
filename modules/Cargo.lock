@@ -613,6 +613,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "stove"
+version = "0.1.0"
+dependencies = [
+ "kit",
+ "omikuji-module",
+ "serde",
+]
+
+[[package]]
 name = "subtle"
 version = "2.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"

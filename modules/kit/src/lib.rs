@@ -6,6 +6,7 @@
 #[cfg(feature = "crypto")]
 pub mod crypto;
 pub mod de;
+pub mod gzip;
 pub mod hex;
 pub mod path;
 pub mod plan;

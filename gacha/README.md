@@ -79,7 +79,7 @@ A companion comes from the releases of a repo (`repo`) or from this repo (`file`
 ```toml
 [options.companion]
 name = "shmwrap"
-file = "tools/shmwrap.exe"
+repo = "https://github.com/omikuji-launcher/omikuji-companions"
 exe = "shmwrap.exe"
 when = "wrap"
 args = ["${game_args}"]

@@ -1,0 +1,13 @@
+[package]
+name = "stove"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+kit.workspace = true
+omikuji-module.workspace = true
+serde.workspace = true

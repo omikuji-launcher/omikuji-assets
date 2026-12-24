@@ -59,7 +59,7 @@ required = true
 
 [options.companion]
 name = "stepministrator"
-repo = "https://github.com/reakjra/stepministrator"
+repo = "https://github.com/omikuji-launcher/omikuji-companions"
 exe = "stepministrator.exe"
 when = "wrap"
 args = [

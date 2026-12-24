@@ -1,0 +1,76 @@
+schema_version = 2
+id = "stove.chaos-zero-nightmare"
+game_slug = "chaos-zero-nightmare"
+display_name = "Chaos Zero Nightmare"
+publisher = "Smilegate"
+category = "Smilegate"
+app_id_prefix = "chaos-zero-nightmare"
+letter_fallback = "C"
+
+module = "stove"
+uses_temp_dir = false
+install_folder_name = "Chaos Zero Nightmare"
+exe_name = "bin/ucldr_ChaosZeroNightmare_GL_loader_x64.exe"
+data_folder = "bin"
+
+runner = "https://dawn.wine/dawn-winery/dwproton"
+anti_cheat = "UNCHEATER"
+
+[env]
+GAMEID = "umu-stovelauncher"
+
+[strategy_config]
+game_id = "STOVE_CHAOSZERO"
+cdn = "https://chaoszero-dl.game.onstove.com"
+known_version = 60
+exe_args = ["bin\\ssr-stove-shield.exe"]
+community = "chaoszeronightmare"
+
+[strategy_config.art]
+image = "https://static-pubcomm.onstove.com/live/czn/brand/images/common/bg_main.webp"
+video = "https://static-pubcomm.onstove.com/live/czn/brand/images/common/video/main_desktop.mp4"
+
+[[strategy_config.channels]]
+language = "en"
+key = "en"
+events = 139240
+updates = 142421
+notices = 139238
+
+[[strategy_config.channels]]
+language = "ja"
+key = "jp"
+events = 139266
+updates = 142491
+notices = 139263
+
+[[strategy_config.channels]]
+language = "ko"
+key = "kr"
+events = 139252
+updates = 142486
+notices = 139250
+
+[[editions]]
+id = "global"
+label = "Global"
+
+[[options]]
+id = "stovepipe"
+label = "STOVE sign in"
+required = true
+
+[options.companion]
+name = "stovepipe"
+repo = "https://github.com/omikuji-launcher/omikuji-companions"
+exe = "stovepipe.exe"
+when = "wrap"
+args = ["${game_args}"]
+
+[[options]]
+id = "ask-account"
+label = "Ask for the account every time"
+description = "Shows the STOVE sign in on every launch so you can switch accounts"
+
+[options.env]
+STOVEPIPE_ASK = "1"
