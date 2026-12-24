@@ -9,7 +9,7 @@ A module holds the logic of one publisher: its api, its file formats and how its
 | `hoyo` | Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd, Petit Planet |
 | `kuro` | Wuthering Waves, Punishing: Gray Raven |
 | `manjuu` | Azur Promilia (China, TW/HK/MO, Bilibili) |
-| `stove` | Chaos Zero Nightmare |
+| `stove` | Chaos Zero Nightmare, Epic Seven |
 | `sunborn` | Girls' Frontline 2: Exilium |
 | `yostar` | Arknights (Global, Japan, Korea), Stella Sora, Azur Promilia (Japan) |
 

@@ -1,0 +1,82 @@
+schema_version = 2
+id = "stove.epic-seven"
+game_slug = "epic-seven"
+display_name = "Epic Seven"
+publisher = "Smilegate"
+category = "Smilegate"
+app_id_prefix = "epic-seven"
+letter_fallback = "E"
+
+module = "stove"
+uses_temp_dir = false
+install_folder_name = "Epic Seven"
+exe_name = "ucldr_Epic7_GL_loader_x64.exe"
+data_folder = "."
+
+runner = "https://dawn.wine/dawn-winery/dwproton"
+anti_cheat = "UNCHEATER"
+
+[env]
+GAMEID = "umu-stovelauncher"
+
+[strategy_config]
+game_id = "STOVE_EPIC7"
+cdn = "https://epic7pc-dl.game.onstove.com"
+known_version = 55
+exe_args = ["EpicSeven.exe"]
+community = "epicseven"
+
+[strategy_config.art]
+image = "https://d2x8kymwjom7h7.cloudfront.net/live/application_no/10009/partners-sns-api/CP%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0BGML210b11_1796875244861.jpg"
+
+[[strategy_config.channels]]
+language = "en"
+key = "global"
+events = 988
+updates = 986
+notices = 985
+
+[[strategy_config.channels]]
+language = "ja"
+key = "jp"
+events = 1351
+updates = 1350
+notices = 1349
+
+[[strategy_config.channels]]
+language = "ko"
+key = "kr"
+events = 1000
+updates = 997
+notices = 995
+
+[[strategy_config.channels]]
+language = "zh-Hant"
+key = "tw"
+events = 1014
+updates = 1003
+notices = 1002
+
+[[editions]]
+id = "global"
+label = "Global"
+
+[[options]]
+id = "stovepipe"
+label = "STOVE sign in"
+required = true
+
+[options.companion]
+name = "stovepipe"
+repo = "https://github.com/omikuji-launcher/omikuji-companions"
+exe = "stovepipe.exe"
+when = "wrap"
+args = ["${game_args}"]
+
+[[options]]
+id = "ask-account"
+label = "Ask for the account every time"
+description = "Shows the STOVE sign in on every launch so you can switch accounts"
+
+[options.env]
+STOVEPIPE_ASK = "1"
