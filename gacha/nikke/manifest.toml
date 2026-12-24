@@ -1,0 +1,67 @@
+schema_version = 2
+id = "levelinfinite.nikke"
+game_slug = "nikke"
+display_name = "GODDESS OF VICTORY: NIKKE"
+publisher = "Level Infinite"
+category = "Level Infinite"
+app_id_prefix = "nikke"
+letter_fallback = "N"
+
+module = "levelinfinite"
+uses_temp_dir = false
+install_folder_name = "NIKKE"
+exe_name = "NIKKE/game/nikke.exe"
+data_folder = "NIKKE/game/nikke_Data"
+
+runner = "https://dawn.wine/dawn-winery/dwproton"
+anti_cheat = "ACE"
+
+[env]
+GAMEID = "umu-nikke"
+
+[strategy_config]
+repo_id = 16601
+sail_id = 29080
+resources = "Unity/com_proximabeta_NIKKE"
+
+[strategy_config.art]
+image = "https://nikke-en.com/pc/ossweb-img/og_image.jpg"
+video = "https://nikke-en.com/assets/video-d5b24132.mp4"
+
+[strategy_config.news]
+game_id = "16"
+area_id = "na"
+banners = { primary = 308, secondary = 494 }
+tabs = [
+    { title = "News", primary = 309, secondary = 496 },
+    { title = "Notices", primary = 309, secondary = 892 },
+]
+sites = [
+    { language = "en", article = "https://nikke-en.com/newsdetail.html?content_id=" },
+    { language = "ja", article = "https://nikke-jp.com/newsdetail.html?content_id=" },
+    { language = "ko", article = "https://nikke-kr.com/newsdetail.html?content_id=" },
+]
+
+[[editions]]
+id = "global"
+label = "Global"
+
+[[options]]
+id = "sailpipe"
+label = "Level Infinite sign in"
+required = true
+
+[options.companion]
+name = "sailpipe"
+repo = "https://github.com/omikuji-launcher/omikuji-companions"
+exe = "sailpipe.exe"
+when = "wrap"
+args = ["${game_args}"]
+
+[[options]]
+id = "ask-account"
+label = "Ask for the account every time"
+description = "Shows the Level Infinite sign in on every launch so you can switch accounts"
+
+[options.env]
+SAILPIPE_ASK = "1"

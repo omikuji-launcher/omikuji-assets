@@ -1,0 +1,20 @@
+[package]
+name = "levelinfinite"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+aes.workspace = true
+cbc.workspace = true
+kit.workspace = true
+lz4_flex = { version = "0.14", default-features = false, features = ["std", "safe-decode"] }
+lzma-rs = "0.3"
+omikuji-module.workspace = true
+prost.workspace = true
+ruzstd.workspace = true
+serde.workspace = true
+serde_json.workspace = true

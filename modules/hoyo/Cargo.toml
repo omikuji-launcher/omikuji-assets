@@ -10,7 +10,7 @@ crate-type = ["cdylib"]
 [dependencies]
 kit.workspace = true
 omikuji-module.workspace = true
-prost = "0.13"
-ruzstd = "0.9.1"
+prost.workspace = true
+ruzstd.workspace = true
 serde.workspace = true
 serde_json.workspace = true

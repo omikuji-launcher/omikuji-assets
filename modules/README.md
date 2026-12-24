@@ -8,6 +8,7 @@ A module holds the logic of one publisher: its api, its file formats and how its
 | `gryphline` | Arknights: Endfield, Arknights (China, Bilibili) |
 | `hoyo` | Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Honkai Impact 3rd, Petit Planet |
 | `kuro` | Wuthering Waves, Punishing: Gray Raven |
+| `levelinfinite` | GODDESS OF VICTORY: NIKKE |
 | `manjuu` | Azur Promilia (China, TW/HK/MO, Bilibili) |
 | `stove` | Chaos Zero Nightmare, Epic Seven |
 | `sunborn` | Girls' Frontline 2: Exilium |
@@ -32,6 +33,8 @@ cargo build --release --target wasm32-unknown-unknown
 To try the modules in Omikuji run `scripts/serve-assets.sh`. It builds them and serves this repo locally so any installed Omikuji can use it.
 
 To build against a local contract pass the path of the [omikuji](https://github.com/omikuji-launcher/omikuji) repo: `scripts/serve-assets.sh ../omikuji`
+
+To try unreleased companions pass the path of the [omikuji-companions](https://github.com/omikuji-launcher/omikuji-companions) repo. It builds them and Omikuji uses them until the script stops. Both paths can go together: `scripts/serve-assets.sh ../omikuji ../omikuji-companions`
 
 CI checks these:
 
