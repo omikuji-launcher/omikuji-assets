@@ -1,0 +1,27 @@
+name: Rustfmt
+
+on:
+  push:
+    branches:
+      - main
+      - next
+    paths:
+      - 'modules/**.rs'
+  pull_request:
+    paths:
+      - 'modules/**.rs'
+  workflow_dispatch:
+
+jobs:
+  fmt:
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: modules
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Rustfmt
+        run: cargo fmt --all --check

@@ -1,0 +1,16 @@
+[package]
+name = "hoyo"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+kit.workspace = true
+omikuji-module.workspace = true
+prost = "0.13"
+ruzstd = "0.9.1"
+serde.workspace = true
+serde_json.workspace = true

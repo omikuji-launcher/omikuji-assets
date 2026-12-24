@@ -1,0 +1,51 @@
+schema_version = 2
+id = "kurogame.wuwa"
+game_slug = "wuwa"
+display_name = "Wuthering Waves"
+publisher = "Kuro Games"
+category = "Kuro Games"
+app_id_prefix = "wuwa"
+letter_fallback = "W"
+
+install_strategy = "kuro_resource_index"
+module = "kuro"
+uses_temp_dir = false
+install_folder_name = "Wuthering Waves"
+exe_name = "Client/Binaries/Win64/Client-Win64-Shipping.exe"
+data_folder = "Client/Content"
+
+anti_cheat = "ACE"
+
+[strategy_config]
+default_pack = "hd"
+
+[strategy_config.packs]
+sd = { label = "SD", short = "SD", folder = "Client/Content/SD", extra_folders = ["Client/Saved/Resources/*/Option_Pack_*_SD"], args = ["-krqlv=sd"] }
+hd = { label = "HD", short = "HD", folder = "Client/Content/HD", extra_folders = ["Client/Saved/Resources/*/Option_Pack_*_HD"], args = ["-krqlv=hd"] }
+uhd = { label = "UHD", short = "UHD", folder = "Client/Content/UHD", extra_folders = ["Client/Saved/Resources/*/Option_Pack_*_UHD"], args = ["-krqlv=uhd"] }
+
+[[editions]]
+id = "global"
+label = "Global"
+
+[editions.strategy_config]
+index_url = "https://prod-alicdn-gamestarter.kurogame.com/launcher/game/50004_P7xcUZnEr1AXIGON25E6KjpOgTlVrg6e/G153/official/index.json"
+pulls_history_url = "https://gmserver-api.aki-game2.net/gacha/record/query"
+launcher = { host = "https://prod-alicdn-gamestarter.kurogame.com/launcher", id = "50004_P7xcUZnEr1AXIGON25E6KjpOgTlVrg6e/G153", server = "official" }
+
+[[editions]]
+id = "china"
+label = "China"
+
+[editions.strategy_config]
+index_url = "https://prod-cn-alicdn-gamestarter.kurogame.com/launcher/game/10003_oLNgHF1CESo51DGHN2odtp40e3oI1HfZ/G152/official/index.json"
+launcher = { host = "https://prod-cn-alicdn-gamestarter.kurogame.com/launcher", id = "10003_oLNgHF1CESo51DGHN2odtp40e3oI1HfZ/G152", server = "official" }
+
+[[editions]]
+id = "bilibili"
+label = "Bilibili"
+news_edition = "china"
+
+[editions.strategy_config]
+index_url = "https://prod-cn-alicdn-gamestarter.kurogame.com/launcher/game/10004_IY6xmlAusbImBjWrpPj1OwNuirXEO44x/G152/bilibili/index.json"
+launcher = { host = "https://prod-cn-alicdn-gamestarter.kurogame.com/launcher", id = "10004_IY6xmlAusbImBjWrpPj1OwNuirXEO44x/G152", server = "bilibili" }

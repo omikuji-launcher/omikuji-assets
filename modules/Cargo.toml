@@ -1,0 +1,20 @@
+[workspace]
+resolver = "3"
+members = ["elementa", "gryphline", "hoyo", "kit", "kuro", "manjuu", "sunborn", "yostar"]
+
+[workspace.dependencies]
+aes = "0.8"
+base64 = "0.22"
+cbc = { version = "0.1", features = ["alloc"] }
+kit = { path = "kit" }
+md-5 = "0.10"
+miniz_oxide = "0.8"
+omikuji-module = { git = "https://github.com/omikuji-launcher/omikuji", rev = "8662799c29439a4ed4b26d878d7ac01297b3125f" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+strip = true
+lto = true
+opt-level = "s"
+panic = "abort"

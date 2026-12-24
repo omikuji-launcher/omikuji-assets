@@ -1,0 +1,73 @@
+schema_version = 2
+id = "manjuu.azur-promilia"
+game_slug = "azur-promilia"
+display_name = "Azur Promilia"
+publisher = "Manjuu"
+category = "Manjuu"
+app_id_prefix = "azur-promilia"
+letter_fallback = "A"
+
+module = "manjuu"
+uses_temp_dir = false
+install_folder_name = "Azur Promilia"
+exe_name = "AzurPromilia.exe"
+data_folder = "AzurPromilia_Data"
+
+runner = "https://dawn.wine/dawn-winery/dwproton"
+anti_cheat = "ACE"
+
+[strategy_config]
+start_arg = "azurpromilia_launcher"
+
+[[editions]]
+id = "japan"
+label = "Japan"
+module = "yostar"
+exe_name = "AzurPromiliaJP.exe"
+data_folder = "AzurPromiliaJP_Data"
+
+[editions.strategy_config]
+api_url = "https://api-launcher-jp.yo-star.com"
+cdn_url = "https://launcher-pkg-azupro-jp.yo-star.com"
+game_tag = "AZUPRO_JP"
+product = "AzurPromiliaJP"
+salt = "DE7108E9B2842FD460F4777702727869"
+
+[[editions]]
+id = "china"
+label = "China"
+
+[editions.strategy_config]
+hosts = ["https://api-grp.manjuu.com", "https://api-grp-l2.manjuu.com"]
+launcher_id = "93cdd43e096046138053253dc56d3562"
+app_id = "354"
+channel_code = "C000"
+sub_channel_code = "SC000"
+secret_key = "20bccb31-fb57-4683-b6d8-6314d43811f2"
+launcher_version = "1.0.1.1"
+
+[[editions]]
+id = "taiwan"
+label = "TW/HK/MO"
+
+[editions.strategy_config]
+hosts = ["https://api-grp-rgn1.jimi-global.com", "https://l2-api-grp-rgn1.jimi-global.com"]
+launcher_id = "1a3ee4447516436a9ec4b5d1ec1635e2"
+app_id = "434"
+channel_code = "C500"
+sub_channel_code = "SC500"
+secret_key = "13236ff1-87c6-4331-9175-7b7bcaba7942"
+launcher_version = "1.0.2.2"
+
+[[editions]]
+id = "bilibili"
+label = "Bilibili"
+
+[editions.strategy_config]
+hosts = ["https://api-grp.manjuu.com", "https://api-grp-l2.manjuu.com"]
+launcher_id = "741e8ecd27934b5bb8c1e77ca148d4a8"
+app_id = "354"
+channel_code = "C001"
+sub_channel_code = "SC010"
+secret_key = "20bccb31-fb57-4683-b6d8-6314d43811f2"
+launcher_version = "1.0.2.3"

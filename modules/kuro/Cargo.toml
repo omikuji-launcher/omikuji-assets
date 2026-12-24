@@ -1,0 +1,15 @@
+[package]
+name = "kuro"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+indexmap = { version = "2", features = ["serde"] }
+kit.workspace = true
+omikuji-module.workspace = true
+serde.workspace = true
+serde_json.workspace = true

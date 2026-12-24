@@ -1,0 +1,34 @@
+name: Clippy
+
+on:
+  push:
+    branches:
+      - main
+      - next
+    paths:
+      - 'modules/**'
+  pull_request:
+    paths:
+      - 'modules/**'
+  workflow_dispatch:
+
+jobs:
+  clippy:
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: modules
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Add the wasm target
+        run: rustup target add wasm32-unknown-unknown
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: modules
+
+      - name: Clippy
+        run: cargo clippy --workspace --target wasm32-unknown-unknown -- -D warnings

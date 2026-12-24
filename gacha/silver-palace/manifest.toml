@@ -1,0 +1,40 @@
+schema_version = 2
+id = "elementa.silver-palace"
+game_slug = "silver-palace"
+display_name = "Silver Palace"
+publisher = "Elementa"
+category = "Elementa"
+app_id_prefix = "silver-palace"
+letter_fallback = "S"
+
+module = "elementa"
+install_folder_name = "Silver Palace"
+exe_name = "SilverPalace/Binaries/Win64/SilverPalaceClient-Win64-Shipping.exe"
+data_folder = "SilverPalace"
+
+[strategy_config]
+hosts = ["https://launch-server-ob.silverpalacegame.com", "https://launch-server-ob.elementagames.com"]
+server_key = "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEQ8VBykKJbU402qE1GM6+3Z7D4P+PDhuzi9ibuJzpNXCtsThy+I4c5DQhzA9OkjWq3QU+4TFoXU3f4lluzsACPg=="
+app_id = "silver"
+region = "SG"
+env = "release"
+launch_platform = "official"
+launcher_version = "1.2.8.2345"
+shm_prefix = "SilverPalace_"
+release_env = "official_global_release"
+
+[[editions]]
+id = "global"
+label = "Global"
+
+[[options]]
+id = "shmwrap"
+label = "Launcher check"
+required = true
+
+[options.companion]
+name = "shmwrap"
+file = "tools/shmwrap.exe"
+exe = "shmwrap.exe"
+when = "wrap"
+args = ["${game_args}"]
