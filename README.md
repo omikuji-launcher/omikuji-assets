@@ -26,3 +26,9 @@ fetch_url = "https://raw.githubusercontent.com/<you>/omikuji-assets/dist"
 ## Credits
 
 - The EGL dummy: [Heroic Games Launcher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher).
+
+## License
+
+GPL-3.0-or-later. See [LICENSE](LICENSE).
+
+Game art and icons belong to their publishers and are not covered by it.

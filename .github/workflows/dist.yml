@@ -38,7 +38,7 @@ jobs:
       - name: Assemble dist
         run: |
           mkdir -p _dist/modules
-          cp -r gacha runtime _dist/
+          cp -r gacha runtime LICENSE _dist/
           cp modules/target/wasm32-unknown-unknown/release/*.wasm _dist/modules/
 
       - name: Push dist

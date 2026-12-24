@@ -1,3 +1,5 @@
+// based on elleqt's integration: https://github.com/an-anime-team/game-integrations
+
 mod api;
 mod launch;
 mod lys;
