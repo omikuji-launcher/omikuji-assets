@@ -3,6 +3,7 @@ mod blacklist;
 mod channel;
 mod plan;
 mod proto;
+mod pulls;
 mod showcase;
 mod voices;
 
@@ -14,6 +15,7 @@ use kit::version::{dotversion, first, globalgamemanagers, unity_file};
 use omikuji_module::anyhow::{Context, Result};
 use omikuji_module::packs::{PackFiles, PackSet};
 use omikuji_module::plan::{Job, Plan};
+use omikuji_module::pulls::{PullsHistory, SavedPulls};
 use omikuji_module::showcase::{Background, News};
 use omikuji_module::{Abilities, Game, GameModule, InstallSize, Update, export, normalize_version};
 
@@ -109,11 +111,12 @@ impl GameModule for Hoyo {
         Voices::of(game)?.files(game)
     }
 
-    fn abilities(_game: &Game) -> Abilities {
+    fn abilities(game: &Game) -> Abilities {
         Abilities {
             import: true,
             repair: true,
-            ..Abilities::default()
+            pulls_history: pulls::supported(game),
+            rarity_colors: pulls::rarity_colors(),
         }
     }
 
@@ -135,6 +138,10 @@ impl GameModule for Hoyo {
 
     fn news(game: &Game, language: &str) -> Result<News> {
         showcase::news(game, language)
+    }
+
+    fn pulls_history(game: &Game, saved: &SavedPulls) -> Result<Option<PullsHistory>> {
+        pulls::history(game, saved)
     }
 }
 

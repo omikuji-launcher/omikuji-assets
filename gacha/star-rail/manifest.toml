@@ -39,11 +39,19 @@ voice_locales = [
     { id = "ko-kr", label = "Korean", short = "KR", folder_name = "Korean" },
     { id = "zh-cn", label = "Chinese", short = "CN", folder_name = "Chinese(PRC)" },
 ]
+pulls_banners = [
+    { id = "11", name = "Character Event", hard_pity = 90 },
+    { id = "12", name = "Light Cone Event", hard_pity = 80 },
+    { id = "21", name = "Character Collab", hard_pity = 90, endpoint = "getLdGachaLog" },
+    { id = "22", name = "Light Cone Collab", hard_pity = 80, endpoint = "getLdGachaLog" },
+    { id = "1", name = "Stellar", hard_pity = 90 },
+    { id = "2", name = "Departure", hard_pity = 50 },
+]
 
 [[editions]]
 id = "global"
 label = "Global"
-strategy_config = { biz_id = "4ziysqXOQ8" }
+strategy_config = { biz_id = "4ziysqXOQ8", pulls_history_url = "https://public-operation-hkrpg-sg.hoyoverse.com/common/hkrpg_gacha_record/api" }
 
 [[editions]]
 id = "china"

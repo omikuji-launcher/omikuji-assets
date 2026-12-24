@@ -11,4 +11,5 @@ pub mod path;
 pub mod plan;
 pub mod showcase;
 pub mod version;
+pub mod web_cache;
 pub mod zip;

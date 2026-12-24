@@ -1,7 +1,9 @@
 use std::collections::{BTreeMap, HashMap};
 
 use kit::de;
+use kit::path::join;
 use kit::showcase::utc_time;
+use kit::web_cache::newest_key;
 use omikuji_module::Game;
 use omikuji_module::anyhow::{Context, Result, bail};
 use omikuji_module::http::Request;
@@ -11,12 +13,8 @@ use serde::Deserialize;
 use serde_json::Value;
 
 const USERS: &str = "AppData/LocalLow/Gryphline/Endfield/ClientData/User";
-const CACHE_ENTRIES: &str = "AppData/Local/PlatformProcess/Cache/data_1";
-const HEADER_SIZE: usize = 8192;
-const BLOCK_SIZE: usize = 256;
-const CREATED_AT: usize = 24;
-const KEY_AT: usize = 96;
-const PAGE: &[u8] = b"/page/gacha_char?";
+const CACHE: &str = "AppData/Local/PlatformProcess/Cache";
+const PAGE: &str = "/page/gacha_char?";
 
 const WAIT_MS: u64 = 300;
 const TOP_RARITY: u8 = 6;
@@ -179,27 +177,8 @@ fn last_user() -> Result<Option<String>> {
 }
 
 fn newest_link() -> Result<Option<String>> {
-    let Some(cache) = user_folder::read(CACHE_ENTRIES)? else {
-        return Ok(None);
-    };
-    Ok(cache
-        .get(HEADER_SIZE..)
-        .unwrap_or_default()
-        .chunks(BLOCK_SIZE)
-        .enumerate()
-        .filter_map(|(block, start)| {
-            let key = start.get(KEY_AT..)?;
-            let page = key.windows(PAGE.len()).position(|part| part == PAGE)?;
-            let created = start.get(CREATED_AT..)?.first_chunk()?;
-            let query = HEADER_SIZE + block * BLOCK_SIZE + KEY_AT + page + PAGE.len();
-            Some((u64::from_le_bytes(*created), query))
-        })
-        .max()
-        .map(|(_, query)| {
-            let end = |b: &u8| !b.is_ascii_graphic();
-            let query = cache[query..].split(end).next().unwrap_or_default();
-            String::from_utf8_lossy(query).into_owned()
-        }))
+    let newest = newest_key(|file| user_folder::read(&join(&[CACHE, file])), PAGE)?;
+    Ok(newest.and_then(|(_, key)| Some(key.split_once(PAGE)?.1.to_string())))
 }
 
 impl Page {
