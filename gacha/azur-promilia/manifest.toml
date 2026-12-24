@@ -62,6 +62,7 @@ launcher_version = "1.0.2.2"
 [[editions]]
 id = "bilibili"
 label = "Bilibili"
+icon = "icon-bilibili.png"
 
 [editions.strategy_config]
 hosts = ["https://api-grp.manjuu.com", "https://api-grp-l2.manjuu.com"]

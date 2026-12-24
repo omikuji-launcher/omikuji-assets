@@ -15,6 +15,8 @@ What [Omikuji](https://github.com/omikuji-launcher/omikuji) downloads at runtime
 
 Every push to `main` builds the modules and tools and force-pushes them to the `dist` branch together with `gacha/` and `runtime/`. Omikuji reads everything from `dist` except the EGL dummy which has its own url pointing at `main`.
 
+Icons update by themselves: three times a week `scripts/update-icons.sh` checks the App Store and biligame for every icon listed in `scripts/icons.json`. To keep an icon picked by hand remove it from that list.
+
 To use a fork and/or test, change `fetch_url` under `[assets]` in `settings.toml`:
 
 ```toml

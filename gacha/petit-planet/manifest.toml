@@ -46,6 +46,7 @@ strategy_config = { biz_id = "ERYDdvf0w8" }
 [[editions]]
 id = "bilibili"
 label = "Bilibili"
+icon = "icon-bilibili.png"
 strategy_config = { biz_id = "eZagW2Svyy", region = "china", launcher_id = "OnWttnGuLD", channel = { channel = 14, sub_channel = 0, cps = "pcbilibili" } }
 
 [[options]]

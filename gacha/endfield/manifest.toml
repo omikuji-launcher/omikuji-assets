@@ -42,6 +42,7 @@ sub_channel = 1
 [[editions]]
 id = "bilibili"
 label = "Bilibili"
+icon = "icon-bilibili.png"
 news_edition = "china"
 
 [editions.strategy_config]

@@ -1,0 +1,113 @@
+{
+  "arknights/icon.png": {
+    "store": "apple",
+    "id": 1464872022,
+    "current": "/image/thumb/Purple211/v4/25/e0/a8/25e0a896-fda6-db47-ae50-db5f7207c030/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.png"
+  },
+  "arknights/icon-bilibili.png": {
+    "store": "biligame",
+    "id": 101772,
+    "current": "/bfs/game/c55c98f1f31c4d2a217ffbe3187f7bce090fb6b1.jpg"
+  },
+  "azur-promilia/icon.png": {
+    "store": "apple",
+    "id": 6787982572,
+    "country": "jp",
+    "current": "/image/thumb/Purple211/v4/15/36/1b/15361bd1-4023-9342-8beb-9c6ba039912f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.png"
+  },
+  "azur-promilia/icon-bilibili.png": {
+    "store": "biligame",
+    "id": 114346,
+    "current": "/bfs/game/207befb2aa26c7c5424ba4f8eb0f6350bdf96398.jpg"
+  },
+  "endfield/icon.png": {
+    "store": "apple",
+    "id": 6752642477,
+    "current": "/image/thumb/Purple221/v4/9b/ec/0b/9bec0b72-3d0e-893b-2a13-beec7705436d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.png"
+  },
+  "endfield/icon-bilibili.png": {
+    "store": "biligame",
+    "id": 108406,
+    "current": "/bfs/game/6b41d58f3cef6f452e4d460e4cde5faf85ac3be0.png"
+  },
+  "genshin/icon.png": {
+    "store": "apple",
+    "id": 1517783697,
+    "current": "/image/thumb/Purple221/v4/61/14/5a/61145a81-aa5b-4976-ad4a-1e2c686f4925/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.png"
+  },
+  "genshin/icon-bilibili.png": {
+    "store": "biligame",
+    "id": 103496,
+    "current": "/bfs/game/c94f11ebc80e85bac4cc5efcfb8354371d217641.png"
+  },
+  "gf2-exilium/icon.png": {
+    "store": "apple",
+    "id": 6502505286,
+    "current": "/image/thumb/Purple221/v4/e2/e9/42/e2e942a6-474b-de24-3e8c-87e6f9d10525/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.png"
+  },
+  "honkai-impact/icon.png": {
+    "store": "apple",
+    "id": 1336342304,
+    "current": "/image/thumb/Purple211/v4/6b/1b/cc/6b1bccec-1c24-585b-6e1d-40593e31ae2e/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/512x512bb.png"
+  },
+  "petit-planet/icon.png": {
+    "store": "apple",
+    "id": 6776621908,
+    "current": "/image/thumb/Purple221/v4/09/f6/31/09f63116-76ce-de1a-aa94-d251a327adc8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.png"
+  },
+  "petit-planet/icon-bilibili.png": {
+    "store": "biligame",
+    "id": 120714,
+    "current": "/bfs/game/d783eb249288dd7feb7db8d46d1dcbfd98fc3a05.png"
+  },
+  "pgr/icon.png": {
+    "store": "apple",
+    "id": 1571685286,
+    "current": "/image/thumb/Purple211/v4/a4/fc/8d/a4fc8d6f-022d-0662-9d01-83473ea42e56/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.png"
+  },
+  "pgr/icon-bilibili.png": {
+    "store": "biligame",
+    "id": 102242,
+    "current": "/bfs/game/e0726be0664807fcb27b7c86ad3e7eca0d3889c3.png"
+  },
+  "silver-palace/icon.png": {
+    "store": "apple",
+    "id": 6758292278,
+    "current": "/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.png"
+  },
+  "star-rail/icon.png": {
+    "store": "apple",
+    "id": 1599719154,
+    "current": "/image/thumb/Purple211/v4/ac/a1/68/aca16826-6fa8-ecca-3730-5ea4578e35b4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.png"
+  },
+  "star-rail/icon-bilibili.png": {
+    "store": "biligame",
+    "id": 107800,
+    "current": "/bfs/game/e394b6a2da35cdda28896051685a32a01acb1ff5.png"
+  },
+  "stella-sora/icon.png": {
+    "store": "apple",
+    "id": 6738407069,
+    "current": "/image/thumb/Purple211/v4/43/cc/98/43cc9858-4e32-dc8a-3190-f1f5d03f4431/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.png"
+  },
+  "wuwa/icon.png": {
+    "store": "apple",
+    "id": 6475033368,
+    "current": "/image/thumb/Purple221/v4/0a/2e/7c/0a2e7c43-24ce-d8b3-ad4c-cb238014a9e4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.png"
+  },
+  "wuwa/icon-bilibili.png": {
+    "store": "biligame",
+    "id": 109108,
+    "current": "/bfs/game/f7282c58e8edcb1758b0b2dd6faebefb161d7a01.jpg"
+  },
+  "zzz/icon.png": {
+    "store": "apple",
+    "id": 1606356401,
+    "current": "/image/thumb/Purple221/v4/ee/ae/db/eeaedbac-7857-3798-b6ff-de536ff16c77/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.png"
+  },
+  "zzz/icon-bilibili.png": {
+    "store": "biligame",
+    "id": 108434,
+    "current": "/bfs/game/b26dc4825cfc1d0e292e8f730024dcdbf390e93f.png"
+  }
+}

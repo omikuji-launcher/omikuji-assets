@@ -53,6 +53,7 @@ strategy_config = { biz_id = "1Z8W5NHUQb" }
 [[editions]]
 id = "bilibili"
 label = "Bilibili"
+icon = "icon-bilibili.png"
 exe_name = "YuanShen.exe"
 data_folder = "YuanShen_Data"
 strategy_config = { biz_id = "T2S0Gz4Dr2", region = "china", launcher_id = "umfgRO5gh5", channel = { channel = 14, sub_channel = 0, cps = "bilibili" } }

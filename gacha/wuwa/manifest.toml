@@ -44,6 +44,7 @@ launcher = { host = "https://prod-cn-alicdn-gamestarter.kurogame.com/launcher", 
 [[editions]]
 id = "bilibili"
 label = "Bilibili"
+icon = "icon-bilibili.png"
 news_edition = "china"
 
 [editions.strategy_config]

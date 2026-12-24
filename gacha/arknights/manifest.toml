@@ -61,6 +61,7 @@ sub_channel = 1
 [[editions]]
 id = "bilibili"
 label = "Bilibili"
+icon = "icon-bilibili.png"
 news_edition = "china"
 install_strategy = "gryphline_resource_patch"
 module = "gryphline"
