@@ -1,0 +1,56 @@
+schema_version = 3
+id = "arknights"
+display_name = "Arknights"
+app_id_prefix = "arknights-yostar"
+
+publisher = "Yostar"
+module = "yostar"
+exe = "Arknights.exe"
+data_folder = "Arknights_Data"
+
+[config]
+salt = "DE7108E9B2842FD460F4777702727869"
+
+[editions.global]
+label = "Global"
+
+[editions.global.config]
+api_url = "https://api-launcher-en.yo-star.com"
+cdn_url = "https://launcher-pkg-ark-en.yo-star.com"
+game_tag = "Arknights_EN"
+
+[editions.japan]
+label = "Japan"
+
+[editions.japan.config]
+api_url = "https://api-launcher-jp.yo-star.com"
+cdn_url = "https://launcher-pkg-ark-jp.yo-star.com"
+game_tag = "Arknights_JP"
+
+[editions.korea]
+label = "Korea"
+
+[editions.korea.config]
+api_url = "https://api-launcher-kr.yo-star.com"
+cdn_url = "https://launcher-pkg-ark-kr.yo-star.com"
+game_tag = "Arknights_KR"
+
+[editions.china]
+label = "China"
+module = "gryphline"
+uses_temp_dir = true
+
+[editions.china.config]
+api_base = "https://launcher.hypergryph.com/api"
+game_appcode = "GzD1CpaWgmSq1wew"
+launcher_appcode = "abYeZZ16BPluCFyT"
+channel = 1
+sub_channel = 1
+
+[editions.bilibili]
+extends = "china"
+label = "Bilibili"
+news_edition = "china"
+config.channel = 2
+config.sub_channel = 2
+art.icon = "icon-bilibili.png"

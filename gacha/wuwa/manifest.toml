@@ -1,0 +1,65 @@
+schema_version = 3
+id = "wuwa"
+display_name = "Wuthering Waves"
+
+publisher = "Kuro Games"
+module = "kuro"
+exe = "Client/Binaries/Win64/Client-Win64-Shipping.exe"
+data_folder = "Client/Content"
+
+[config]
+default_pack = "hd"
+
+[config.packs.sd]
+label = "SD"
+short = "SD"
+folder = "Client/Content/SD"
+extra_folders = ["Client/Saved/Resources/*/Option_Pack_*_SD"]
+args = ["-krqlv=sd"]
+
+[config.packs.hd]
+label = "HD"
+short = "HD"
+folder = "Client/Content/HD"
+extra_folders = ["Client/Saved/Resources/*/Option_Pack_*_HD"]
+args = ["-krqlv=hd"]
+
+[config.packs.uhd]
+label = "UHD"
+short = "UHD"
+folder = "Client/Content/UHD"
+extra_folders = ["Client/Saved/Resources/*/Option_Pack_*_UHD"]
+args = ["-krqlv=uhd"]
+
+[editions.global]
+label = "Global"
+
+[editions.global.config]
+index_url = "https://prod-alicdn-gamestarter.kurogame.com/launcher/game/50004_P7xcUZnEr1AXIGON25E6KjpOgTlVrg6e/G153/official/index.json"
+pulls_history_url = "https://gmserver-api.aki-game2.net/gacha/record/query"
+
+[editions.global.config.launcher]
+host = "https://prod-alicdn-gamestarter.kurogame.com/launcher"
+id = "50004_P7xcUZnEr1AXIGON25E6KjpOgTlVrg6e/G153"
+server = "official"
+
+[editions.china]
+label = "China"
+
+[editions.china.config]
+index_url = "https://prod-cn-alicdn-gamestarter.kurogame.com/launcher/game/10003_oLNgHF1CESo51DGHN2odtp40e3oI1HfZ/G152/official/index.json"
+
+[editions.china.config.launcher]
+host = "https://prod-cn-alicdn-gamestarter.kurogame.com/launcher"
+id = "10003_oLNgHF1CESo51DGHN2odtp40e3oI1HfZ/G152"
+server = "official"
+
+[editions.bilibili]
+extends = "china"
+label = "Bilibili"
+news_edition = "china"
+art.icon = "icon-bilibili.png"
+
+[editions.bilibili.config]
+index_url = "https://prod-cn-alicdn-gamestarter.kurogame.com/launcher/game/10004_IY6xmlAusbImBjWrpPj1OwNuirXEO44x/G152/bilibili/index.json"
+launcher = { id = "10004_IY6xmlAusbImBjWrpPj1OwNuirXEO44x/G152", server = "bilibili" }

@@ -1,0 +1,74 @@
+schema_version = 3
+id = "nikke"
+display_name = "GODDESS OF VICTORY: NIKKE"
+
+publisher = "Level Infinite"
+module = "levelinfinite"
+exe = "NIKKE/game/nikke.exe"
+data_folder = "NIKKE/game/nikke_Data"
+runner = "https://dawn.wine/dawn-winery/dwproton"
+
+[env]
+GAMEID = "umu-nikke"
+
+[config]
+repo_id = 16601
+sail_id = 29080
+resources = "Unity/com_proximabeta_NIKKE"
+
+[config.art]
+image = "https://nikke-en.com/pc/ossweb-img/og_image.jpg"
+video = "https://nikke-en.com/assets/video-d5b24132.mp4"
+
+[config.news]
+game_id = "16"
+area_id = "na"
+banners = { primary = 308, secondary = 494 }
+tabs = [
+    { title = "News", primary = 309, secondary = 496 },
+    { title = "Notices", primary = 309, secondary = 892 },
+]
+sites = [
+    { language = "en", article = "https://nikke-en.com/newsdetail.html?content_id=" },
+    { language = "ja", article = "https://nikke-jp.com/newsdetail.html?content_id=" },
+    { language = "ko", article = "https://nikke-kr.com/newsdetail.html?content_id=" },
+]
+
+[options.sailpipe]
+label = "Level Infinite sign in"
+required = true
+
+[options.sailpipe.companion]
+name = "sailpipe"
+repo = "https://github.com/omikuji-launcher/omikuji-companions"
+exe = "sailpipe.exe"
+when = "wrap"
+args = ["${game_args}"]
+
+[options.ask-account]
+label = "Ask for the account every time"
+description = "Shows the Level Infinite sign in on every launch so you can switch accounts"
+env = { SAILPIPE_ASK = "1" }
+
+[actions.sign_in]
+label = { en = "Sign in", it = "Accedi", es = "Iniciar sesión", pl = "Zaloguj się", ru = "Войти", ja = "サインイン", ko = "로그인", zh_Hans = "登录" }
+color = "secondary"
+
+[actions.sign_in.companion]
+name = "sailpipe"
+repo = "https://github.com/omikuji-launcher/omikuji-companions"
+exe = "sailpipe.exe"
+args = ["--sign-in", "${game_args}"]
+
+[actions.sign_out]
+label = { en = "Sign out", it = "Esci", es = "Cerrar sesión", pl = "Wyloguj się", ru = "Выйти", ja = "サインアウト", ko = "로그아웃", zh_Hans = "退出登录" }
+color = "error"
+
+[actions.sign_out.companion]
+name = "sailpipe"
+repo = "https://github.com/omikuji-launcher/omikuji-companions"
+exe = "sailpipe.exe"
+args = ["--sign-out"]
+
+[editions.global]
+label = "Global"

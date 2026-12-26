@@ -1,0 +1,34 @@
+schema_version = 3
+id = "silver-palace"
+display_name = "Silver Palace"
+
+publisher = "Elementa"
+module = "elementa"
+exe = "SilverPalace/Binaries/Win64/SilverPalaceClient-Win64-Shipping.exe"
+data_folder = "SilverPalace"
+uses_temp_dir = true
+
+[config]
+hosts = ["https://launch-server-ob.silverpalacegame.com", "https://launch-server-ob.elementagames.com"]
+server_key = "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEQ8VBykKJbU402qE1GM6+3Z7D4P+PDhuzi9ibuJzpNXCtsThy+I4c5DQhzA9OkjWq3QU+4TFoXU3f4lluzsACPg=="
+app_id = "silver"
+region = "SG"
+env = "release"
+launch_platform = "official"
+launcher_version = "1.2.8.2345"
+shm_prefix = "SilverPalace_"
+release_env = "official_global_release"
+
+[options.shmwrap]
+label = "Launcher check"
+required = true
+
+[options.shmwrap.companion]
+name = "shmwrap"
+repo = "https://github.com/omikuji-launcher/omikuji-companions"
+exe = "shmwrap.exe"
+when = "wrap"
+args = ["${game_args}"]
+
+[editions.global]
+label = "Global"

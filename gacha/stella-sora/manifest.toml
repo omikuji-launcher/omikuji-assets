@@ -1,0 +1,35 @@
+schema_version = 3
+id = "stella-sora"
+display_name = "Stella Sora"
+
+publisher = "Yostar"
+module = "yostar"
+exe = "StellaSora.exe"
+data_folder = "StellaSora_Data"
+
+[config]
+salt = "DE7108E9B2842FD460F4777702727869"
+
+[editions.global]
+label = "Global"
+
+[editions.global.config]
+api_url = "https://api-launcher-en.yo-star.com"
+cdn_url = "https://launcher-pkg-ss-en.yo-star.com"
+game_tag = "StellaSora_EN"
+
+[editions.japan]
+label = "Japan"
+
+[editions.japan.config]
+api_url = "https://api-launcher-jp.yo-star.com"
+cdn_url = "https://launcher-pkg-ss-jp.yo-star.com"
+game_tag = "StellaSora_JP"
+
+[editions.korea]
+label = "Korea"
+
+[editions.korea.config]
+api_url = "https://api-launcher-kr.yo-star.com"
+cdn_url = "https://launcher-pkg-ss-kr.yo-star.com"
+game_tag = "StellaSora_KR"
