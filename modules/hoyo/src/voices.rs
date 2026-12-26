@@ -46,6 +46,7 @@ impl Voices {
     pub fn pack_set(self) -> PackSet {
         PackSet {
             kind: PackKind::Voice,
+            exclusive: false,
             defaults: self.ids().take(1).map(str::to_string).collect(),
             packs: self
                 .voices

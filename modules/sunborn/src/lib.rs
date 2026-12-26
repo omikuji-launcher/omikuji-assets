@@ -73,8 +73,8 @@ impl GameModule for Sunborn {
         plan::build(files)
     }
 
-    fn packs(game: &Game) -> Result<Option<PackSet>> {
-        Ok(Some(voices::pack_set(Config::of(game)?)))
+    fn packs(game: &Game) -> Result<Vec<PackSet>> {
+        Ok(vec![voices::pack_set(Config::of(game)?)])
     }
 
     fn installed_version(game: &Game) -> Result<Option<String>> {

@@ -9,6 +9,7 @@ use crate::local::voice_dir;
 pub fn pack_set(config: Config) -> PackSet {
     PackSet {
         kind: PackKind::Voice,
+        exclusive: false,
         defaults: config.voices.iter().take(1).map(|v| v.id.clone()).collect(),
         packs: config
             .voices

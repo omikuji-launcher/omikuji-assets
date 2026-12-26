@@ -1,4 +1,5 @@
 use kit::hex;
+use kit::path::windows;
 use omikuji_module::anyhow::{Result, bail};
 use omikuji_module::packs::Effect;
 use omikuji_module::{Game, unix_time};
@@ -43,7 +44,7 @@ pub fn params(game: &Game, game_dir: &str, extra_args: Vec<String>) -> Result<Ef
         );
     }
     let mut args = vec![
-        format!("{game_dir}\\{}", game.exe.replace('/', "\\")),
+        windows(game_dir, &game.exe),
         format!("-Key={}", lys::encrypt_b64(mapping.as_bytes())),
         "-ClickId=".to_string(),
     ];

@@ -78,8 +78,8 @@ impl GameModule for Kuro {
         Krpdiff::open(files.fetched(&diff.path)?)?.apply(files)
     }
 
-    fn packs(game: &Game) -> Result<Option<PackSet>> {
-        Ok(Some(Config::of(game)?.pack_set()))
+    fn packs(game: &Game) -> Result<Vec<PackSet>> {
+        Ok(vec![Config::of(game)?.pack_set()])
     }
 
     fn pack_files(game: &Game) -> Result<Vec<PackFiles>> {

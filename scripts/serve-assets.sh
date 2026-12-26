@@ -105,11 +105,13 @@ restore() {
 }
 
 clean_up() {
+    if (( ${#REVISIONS[@]} )); then
+        rm -f "${REVISIONS[@]}"
+    fi
     if [[ -n "$ORIGINAL" ]]; then
         restore
     fi
     if (( ${#REVISIONS[@]} )); then
-        rm -f "${REVISIONS[@]}"
         echo "the released companions come back on the next launch"
     fi
 }

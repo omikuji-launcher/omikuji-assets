@@ -489,7 +489,7 @@ checksum = "521739c6d2bac4aa25192232afe6841231376b2b26d4d9fae5ecf8ca5772e441"
 [[package]]
 name = "omikuji-module"
 version = "0.1.0"
-source = "git+https://github.com/omikuji-launcher/omikuji?rev=8662799c29439a4ed4b26d878d7ac01297b3125f#8662799c29439a4ed4b26d878d7ac01297b3125f"
+source = "git+https://github.com/omikuji-launcher/omikuji?rev=6fb3da9d61d511abfefa604c7952175fae367728#6fb3da9d61d511abfefa604c7952175fae367728"
 dependencies = [
  "anyhow",
  "indexmap",

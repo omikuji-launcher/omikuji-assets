@@ -2,6 +2,7 @@ mod api;
 mod showcase;
 
 use kit::gzip::gunzip;
+use kit::path::windows;
 use omikuji_module::anyhow::{Context, Result};
 use omikuji_module::files::Files;
 use omikuji_module::folder;
@@ -95,7 +96,7 @@ impl GameModule for Stove {
 
     fn launch_params(game: &Game, game_dir: &str) -> Result<Effect> {
         let config = Config::of(game)?;
-        let exe = format!("{game_dir}\\{}", game.exe.replace('/', "\\"));
+        let exe = windows(game_dir, &game.exe);
         let mut args = vec![
             "--game-id".to_string(),
             config.game_id,

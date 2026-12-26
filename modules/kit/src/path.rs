@@ -13,6 +13,11 @@ pub fn join(parts: &[&str]) -> String {
         .join("/")
 }
 
+/// The Windows path of a file inside `game_dir`.
+pub fn windows(game_dir: &str, path: &str) -> String {
+    format!("{game_dir}\\{}", path.replace('/', "\\"))
+}
+
 /// Percent-encodes a path for use in a url and keeps its `/`.
 pub fn url_encode(path: &str) -> String {
     let mut encoded = String::with_capacity(path.len());

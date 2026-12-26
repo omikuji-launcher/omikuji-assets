@@ -1,51 +1,48 @@
-schema_version = 2
-id = "kurogame.pgr"
-game_slug = "pgr"
+schema_version = 3
+id = "pgr"
 display_name = "Punishing: Gray Raven"
-publisher = "Kuro Games"
-category = "Kuro Games"
-app_id_prefix = "pgr"
-letter_fallback = "P"
 
-install_strategy = "kuro_resource_index"
+publisher = "Kuro Games"
 module = "kuro"
-uses_temp_dir = false
-install_folder_name = "Punishing Gray Raven"
-exe_name = "PGR.exe"
+exe = "PGR.exe"
 data_folder = "PGR_Data"
 
-anti_cheat = "ACE"
-
-[[editions]]
-id = "global"
+[editions.global]
 label = "Global"
 
-[editions.strategy_config]
+[editions.global.config]
 index_url = "https://prod-alicdn-gamestarter.kurogame.com/launcher/game/G143/50015_LWdk9D2Ep9mpJmqBZZkcPBU2YNraEWBQ/index.json"
-launcher = { host = "https://prod-alicdn-gamestarter.kurogame.com/launcher", id = "50015_LWdk9D2Ep9mpJmqBZZkcPBU2YNraEWBQ/G143" }
 
-[[editions]]
-id = "china"
+[editions.global.config.launcher]
+host = "https://prod-alicdn-gamestarter.kurogame.com/launcher"
+id = "50015_LWdk9D2Ep9mpJmqBZZkcPBU2YNraEWBQ/G143"
+
+[editions.china]
 label = "China"
 
-[editions.strategy_config]
+[editions.china.config]
 index_url = "https://prod-cn-alicdn-gamestarter.kurogame.com/launcher/game/G148/10012_RnIUKs3r59Csliu3N0rl5uRWWBOFDaJL/index.json"
-launcher = { host = "https://prod-cn-alicdn-gamestarter.kurogame.com/launcher", id = "10012_RnIUKs3r59Csliu3N0rl5uRWWBOFDaJL/G148" }
 
-[[editions]]
-id = "taiwan"
+[editions.china.config.launcher]
+host = "https://prod-cn-alicdn-gamestarter.kurogame.com/launcher"
+id = "10012_RnIUKs3r59Csliu3N0rl5uRWWBOFDaJL/G148"
+
+[editions.taiwan]
 label = "TW/HK/MO"
 
-[editions.strategy_config]
+[editions.taiwan.config]
 index_url = "https://prod-alicdn-gamestarter.kurogame.com/launcher/game/G279/50016_i2n5NLmdCAmOGP3J1tJOlWKNSMQuyWL7/index.json"
-launcher = { host = "https://prod-alicdn-gamestarter.kurogame.com/launcher", id = "50016_i2n5NLmdCAmOGP3J1tJOlWKNSMQuyWL7/G279" }
 
-[[editions]]
-id = "bilibili"
+[editions.taiwan.config.launcher]
+host = "https://prod-alicdn-gamestarter.kurogame.com/launcher"
+id = "50016_i2n5NLmdCAmOGP3J1tJOlWKNSMQuyWL7/G279"
+
+[editions.bilibili]
+extends = "china"
 label = "Bilibili"
-icon = "icon-bilibili.png"
 news_edition = "china"
+art.icon = "icon-bilibili.png"
 
-[editions.strategy_config]
+[editions.bilibili.config]
 index_url = "https://prod-cn-alicdn-gamestarter.kurogame.com/launcher/game/G148/10011_qYQv6TyyyhCKD3ox3gssyolNPwMoCPZt/index.json"
-launcher = { host = "https://prod-cn-alicdn-gamestarter.kurogame.com/launcher", id = "10011_qYQv6TyyyhCKD3ox3gssyolNPwMoCPZt/G148" }
+launcher = { id = "10011_qYQv6TyyyhCKD3ox3gssyolNPwMoCPZt/G148" }

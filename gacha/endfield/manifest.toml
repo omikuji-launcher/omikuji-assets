@@ -1,63 +1,19 @@
-schema_version = 2
-id = "hypergryph.endfield"
-game_slug = "endfield"
+schema_version = 3
+id = "endfield"
 display_name = "Arknights: Endfield"
-publisher = "Hypergryph"
-category = "Gryphline"
-app_id_prefix = "endfield"
-letter_fallback = "A"
 
-install_strategy = "gryphline_resource_patch"
+publisher = "Gryphline"
 module = "gryphline"
-install_folder_name = "ArknightsEndfield"
-exe_name = "Endfield.exe"
+exe = "Endfield.exe"
 data_folder = "Endfield_Data"
-
-anti_cheat = "ACE"
 args = ["-launcher_lang=en-us", "-launcher_sub_channel=6"]
+uses_temp_dir = true
 
-[[editions]]
-id = "global"
-label = "Global"
-
-[editions.strategy_config]
-api_base = "https://launcher.gryphline.com/api"
-pulls_history_url = "https://ef-webview.gryphline.com/api/record"
-game_appcode = "YDUTE5gscDZ229CW"
-launcher_appcode = "TiaytKBUIEdoEwRT"
-channel = 6
-sub_channel = 6
-
-[[editions]]
-id = "china"
-label = "China"
-
-[editions.strategy_config]
-api_base = "https://launcher.hypergryph.com/api"
-game_appcode = "6LL0KJuqHBVz33WK"
-launcher_appcode = "abYeZZ16BPluCFyT"
-channel = 1
-sub_channel = 1
-
-[[editions]]
-id = "bilibili"
-label = "Bilibili"
-icon = "icon-bilibili.png"
-news_edition = "china"
-
-[editions.strategy_config]
-api_base = "https://launcher.hypergryph.com/api"
-game_appcode = "6LL0KJuqHBVz33WK"
-launcher_appcode = "abYeZZ16BPluCFyT"
-channel = 2
-sub_channel = 2
-
-[[options]]
-id = "stepministrator"
+[options.stepministrator]
 label = "Launcher check"
 required = true
 
-[options.companion]
+[options.stepministrator.companion]
 name = "stepministrator"
 repo = "https://github.com/omikuji-launcher/omikuji-companions"
 exe = "stepministrator.exe"
@@ -70,3 +26,32 @@ args = [
     "--game", "${game_exe}",
     "--", "${game_args}",
 ]
+
+[editions.global]
+label = "Global"
+
+[editions.global.config]
+api_base = "https://launcher.gryphline.com/api"
+pulls_history_url = "https://ef-webview.gryphline.com/api/record"
+game_appcode = "YDUTE5gscDZ229CW"
+launcher_appcode = "TiaytKBUIEdoEwRT"
+channel = 6
+sub_channel = 6
+
+[editions.china]
+label = "China"
+
+[editions.china.config]
+api_base = "https://launcher.hypergryph.com/api"
+game_appcode = "6LL0KJuqHBVz33WK"
+launcher_appcode = "abYeZZ16BPluCFyT"
+channel = 1
+sub_channel = 1
+
+[editions.bilibili]
+extends = "china"
+label = "Bilibili"
+news_edition = "china"
+config.channel = 2
+config.sub_channel = 2
+art.icon = "icon-bilibili.png"

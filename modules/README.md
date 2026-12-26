@@ -21,7 +21,7 @@ A module holds the logic of one publisher: its api, its file formats and how its
 - [Gacha integrations](https://omikuji-launcher.github.io/omikuji/dev/gacha.html) explains how a module works and has a minimal one to start from
 - [Module reference](https://omikuji-launcher.github.io/omikuji/api/omikuji_module/index.html) for the full API
 
-Ids, keys and urls go in the game's [manifest](../gacha/README.md) under `strategy_config`
+Ids, keys and urls go in the game's [manifest](../gacha/README.md) under `config`
 
 ## Building
 

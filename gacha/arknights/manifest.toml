@@ -1,75 +1,56 @@
-schema_version = 2
-id = "yostar.arknights"
-game_slug = "arknights"
+schema_version = 3
+id = "arknights"
 display_name = "Arknights"
-publisher = "Yostar"
-category = "Yostar"
 app_id_prefix = "arknights-yostar"
-letter_fallback = "A"
 
-install_strategy = "yostar_file_index"
+publisher = "Yostar"
 module = "yostar"
-uses_temp_dir = false
-install_folder_name = "Arknights"
-exe_name = "Arknights.exe"
+exe = "Arknights.exe"
 data_folder = "Arknights_Data"
 
-[strategy_config]
+[config]
 salt = "DE7108E9B2842FD460F4777702727869"
 
-[[editions]]
-id = "global"
+[editions.global]
 label = "Global"
 
-[editions.strategy_config]
+[editions.global.config]
 api_url = "https://api-launcher-en.yo-star.com"
 cdn_url = "https://launcher-pkg-ark-en.yo-star.com"
 game_tag = "Arknights_EN"
 
-[[editions]]
-id = "japan"
+[editions.japan]
 label = "Japan"
 
-[editions.strategy_config]
+[editions.japan.config]
 api_url = "https://api-launcher-jp.yo-star.com"
 cdn_url = "https://launcher-pkg-ark-jp.yo-star.com"
 game_tag = "Arknights_JP"
 
-[[editions]]
-id = "korea"
+[editions.korea]
 label = "Korea"
 
-[editions.strategy_config]
+[editions.korea.config]
 api_url = "https://api-launcher-kr.yo-star.com"
 cdn_url = "https://launcher-pkg-ark-kr.yo-star.com"
 game_tag = "Arknights_KR"
 
-[[editions]]
-id = "china"
+[editions.china]
 label = "China"
-install_strategy = "gryphline_resource_patch"
 module = "gryphline"
 uses_temp_dir = true
 
-[editions.strategy_config]
+[editions.china.config]
 api_base = "https://launcher.hypergryph.com/api"
 game_appcode = "GzD1CpaWgmSq1wew"
 launcher_appcode = "abYeZZ16BPluCFyT"
 channel = 1
 sub_channel = 1
 
-[[editions]]
-id = "bilibili"
+[editions.bilibili]
+extends = "china"
 label = "Bilibili"
-icon = "icon-bilibili.png"
 news_edition = "china"
-install_strategy = "gryphline_resource_patch"
-module = "gryphline"
-uses_temp_dir = true
-
-[editions.strategy_config]
-api_base = "https://launcher.hypergryph.com/api"
-game_appcode = "GzD1CpaWgmSq1wew"
-launcher_appcode = "abYeZZ16BPluCFyT"
-channel = 2
-sub_channel = 2
+config.channel = 2
+config.sub_channel = 2
+art.icon = "icon-bilibili.png"

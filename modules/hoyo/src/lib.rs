@@ -103,8 +103,8 @@ impl GameModule for Hoyo {
         plan::plan(game, job)
     }
 
-    fn packs(game: &Game) -> Result<Option<PackSet>> {
-        Ok(Some(Voices::of(game)?.pack_set()))
+    fn packs(game: &Game) -> Result<Vec<PackSet>> {
+        Ok(vec![Voices::of(game)?.pack_set()])
     }
 
     fn pack_files(game: &Game) -> Result<Vec<PackFiles>> {

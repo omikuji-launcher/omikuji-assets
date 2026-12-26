@@ -42,6 +42,7 @@ impl Config {
     pub fn pack_set(self) -> PackSet {
         PackSet {
             kind: PackKind::Texture,
+            exclusive: false,
             defaults: self.default_pack.into_iter().collect(),
             packs: self
                 .packs

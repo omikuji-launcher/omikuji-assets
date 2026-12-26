@@ -1,47 +1,35 @@
-schema_version = 2
-id = "yostar.stella-sora"
-game_slug = "stella-sora"
+schema_version = 3
+id = "stella-sora"
 display_name = "Stella Sora"
-publisher = "Yostar"
-category = "Yostar"
-app_id_prefix = "stella-sora"
-letter_fallback = "S"
 
-install_strategy = "yostar_file_index"
+publisher = "Yostar"
 module = "yostar"
-uses_temp_dir = false
-install_folder_name = "StellaSora"
-exe_name = "StellaSora.exe"
+exe = "StellaSora.exe"
 data_folder = "StellaSora_Data"
 
-anti_cheat = "ACE"
-
-[strategy_config]
+[config]
 salt = "DE7108E9B2842FD460F4777702727869"
 
-[[editions]]
-id = "global"
+[editions.global]
 label = "Global"
 
-[editions.strategy_config]
+[editions.global.config]
 api_url = "https://api-launcher-en.yo-star.com"
 cdn_url = "https://launcher-pkg-ss-en.yo-star.com"
 game_tag = "StellaSora_EN"
 
-[[editions]]
-id = "japan"
+[editions.japan]
 label = "Japan"
 
-[editions.strategy_config]
+[editions.japan.config]
 api_url = "https://api-launcher-jp.yo-star.com"
 cdn_url = "https://launcher-pkg-ss-jp.yo-star.com"
 game_tag = "StellaSora_JP"
 
-[[editions]]
-id = "korea"
+[editions.korea]
 label = "Korea"
 
-[editions.strategy_config]
+[editions.korea.config]
 api_url = "https://api-launcher-kr.yo-star.com"
 cdn_url = "https://launcher-pkg-ss-kr.yo-star.com"
 game_tag = "StellaSora_KR"

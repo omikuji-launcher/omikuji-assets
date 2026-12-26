@@ -3,6 +3,7 @@ mod api;
 mod manifest;
 mod showcase;
 
+use kit::path::windows;
 use kit::plan::size_mismatch_bytes;
 use omikuji_module::anyhow::{Context, Result};
 use omikuji_module::packs::Effect;
@@ -76,7 +77,7 @@ impl GameModule for LevelInfinite {
     fn launch_params(game: &Game, game_dir: &str) -> Result<Effect> {
         let config = Config::of(game)?;
         let installed = Installed::read()?.context("the game isn't fully installed")?;
-        let inside = |path: &str| format!("{game_dir}\\{}", path.replace('/', "\\"));
+        let inside = |path: &str| windows(game_dir, path);
         let args = [
             "--game-id",
             &config.sail_id.to_string(),
