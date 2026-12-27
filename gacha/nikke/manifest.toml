@@ -10,6 +10,7 @@ runner = "https://dawn.wine/dawn-winery/dwproton"
 
 [env]
 GAMEID = "umu-nikke"
+WINE_BLOCK_HOSTS = "nikkelauncher.com"
 
 [config]
 repo_id = 16601
