@@ -1,0 +1,57 @@
+schema_version = 3
+id = "endfield"
+display_name = "Arknights: Endfield"
+
+publisher = "Gryphline"
+module = "gryphline"
+exe = "Endfield.exe"
+data_folder = "Endfield_Data"
+args = ["-launcher_lang=en-us", "-launcher_sub_channel=6"]
+uses_temp_dir = true
+
+[options.stepministrator]
+label = "Launcher check"
+required = true
+
+[options.stepministrator.companion]
+name = "stepministrator"
+repo = "https://github.com/omikuji-launcher/omikuji-companions"
+exe = "stepministrator.exe"
+when = "wrap"
+args = [
+    "--api", "https://launcher.gryphline.com/api",
+    "--appcode", "TiaytKBUIEdoEwRT",
+    "--channel", "6",
+    "--sub-channel", "6",
+    "--game", "${game_exe}",
+    "--", "${game_args}",
+]
+
+[editions.global]
+label = "Global"
+
+[editions.global.config]
+api_base = "https://launcher.gryphline.com/api"
+pulls_history_url = "https://ef-webview.gryphline.com/api/record"
+game_appcode = "YDUTE5gscDZ229CW"
+launcher_appcode = "TiaytKBUIEdoEwRT"
+channel = 6
+sub_channel = 6
+
+[editions.china]
+label = "China"
+
+[editions.china.config]
+api_base = "https://launcher.hypergryph.com/api"
+game_appcode = "6LL0KJuqHBVz33WK"
+launcher_appcode = "abYeZZ16BPluCFyT"
+channel = 1
+sub_channel = 1
+
+[editions.bilibili]
+extends = "china"
+label = "Bilibili"
+news_edition = "china"
+config.channel = 2
+config.sub_channel = 2
+art.icon = "icon-bilibili.png"

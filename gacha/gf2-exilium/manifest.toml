@@ -1,0 +1,46 @@
+schema_version = 3
+id = "gf2-exilium"
+display_name = "Girls' Frontline 2: Exilium"
+
+publisher = "Sunborn"
+module = "sunborn"
+exe = "GF2_Exilium.exe"
+data_folder = "GF2_Exilium_Data"
+uses_temp_dir = true
+
+[config]
+voices = [
+    { id = "japanese", label = "Japanese", short = "JP", prefix = "JP", game_key = 1 },
+    { id = "chinese", label = "Chinese", short = "CN", prefix = "CN", game_key = 0 },
+    { id = "korean", label = "Korean", short = "KR", prefix = "KR", game_key = 2 },
+]
+
+[editions.global]
+label = "Global"
+
+[editions.global.config]
+launcher_url = "https://gf2-launcher-us.sunborngame.com"
+channel = "pc1"
+site = { url = "https://gf2exilium.sunborngame.com", api_url = "https://gf2-web-us-api.sunborngame.com/website" }
+video = { start = "https://gf2exilium.sunborngame.com/main", links = ["/bundle.", "/pc-all_"] }
+
+[editions.haoplay]
+label = "Haoplay"
+
+[editions.haoplay.config]
+launcher_url = "https://gf2-launcher-intl.haoplay.com"
+channel = "haoplay"
+video = { start = "https://gf2.haoplay.com/en/js/home-page.js", links = [".mp4"] }
+
+[editions.china]
+label = "China"
+
+[editions.china.config]
+voices = [
+    { id = "japanese", label = "Japanese", short = "JP", prefix = "JP", game_key = 1 },
+    { id = "chinese", label = "Chinese", short = "CN", prefix = "CN", game_key = 0 },
+]
+launcher_url = "https://gf2-zoneinfo.sunborngame.com"
+channel = "gwpc"
+site = { url = "https://gf2.sunborngame.com", api_url = "https://gf2-web-preregister-api.sunborngame.com/website" }
+video = { start = "https://gf2.sunborngame.com/main", links = ["/bundle.", "/home-video-pc_"] }

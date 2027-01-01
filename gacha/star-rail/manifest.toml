@@ -1,0 +1,56 @@
+schema_version = 3
+id = "star-rail"
+display_name = "Honkai: Star Rail"
+
+publisher = "HoYoverse"
+module = "hoyo"
+exe = "StarRail.exe"
+data_folder = "StarRail_Data"
+runner = "https://dawn.wine/dawn-winery/dwproton"
+
+[config]
+download_blacklist = "StarRail_Data/Persistent/DownloadBlacklist.json"
+voice_dir = "Persistent/Audio/AudioPackage/Windows"
+voice_locales = [
+    { id = "en-us", label = "English", short = "EN", folder_name = "English" },
+    { id = "ja-jp", label = "Japanese", short = "JP", folder_name = "Japanese" },
+    { id = "ko-kr", label = "Korean", short = "KR", folder_name = "Korean" },
+    { id = "zh-cn", label = "Chinese", short = "CN", folder_name = "Chinese(PRC)" },
+]
+pulls_banners = [
+    { id = "11", name = "Character Event", hard_pity = 90 },
+    { id = "12", name = "Light Cone Event", hard_pity = 80 },
+    { id = "21", name = "Character Collab", hard_pity = 90, endpoint = "getLdGachaLog" },
+    { id = "22", name = "Light Cone Collab", hard_pity = 80, endpoint = "getLdGachaLog" },
+    { id = "1", name = "Stellar", hard_pity = 90 },
+    { id = "2", name = "Departure", hard_pity = 50 },
+]
+
+[options.hsrfps]
+label = "120 FPS"
+
+[options.hsrfps.companion]
+name = "hsrfps"
+repo = "https://github.com/omikuji-launcher/omikuji-companions"
+exe = "hsrfps.exe"
+when = "before"
+
+[editions.global]
+label = "Global"
+config.biz_id = "4ziysqXOQ8"
+config.pulls_history_url = "https://public-operation-hkrpg-sg.hoyoverse.com/common/hkrpg_gacha_record/api"
+
+[editions.china]
+label = "China"
+config.biz_id = "64kMb5iAWu"
+
+[editions.bilibili]
+extends = "china"
+label = "Bilibili"
+art.icon = "icon-bilibili.png"
+
+[editions.bilibili.config]
+biz_id = "EdtUqXfCHh"
+region = "china"
+launcher_id = "6P5gHMNyK3"
+channel = { channel = 14, sub_channel = 0, cps = "bilibili_PC" }

@@ -1,0 +1,47 @@
+schema_version = 3
+id = "zzz"
+display_name = "Zenless Zone Zero"
+
+publisher = "HoYoverse"
+module = "hoyo"
+exe = "ZenlessZoneZero.exe"
+data_folder = "ZenlessZoneZero_Data"
+
+[config]
+voice_dir = "StreamingAssets/Audio/Windows/Full"
+voice_locales = [
+    { id = "en-us", label = "English", short = "EN", folder_name = "En" },
+    { id = "ja-jp", label = "Japanese", short = "JP", folder_name = "Jp" },
+    { id = "ko-kr", label = "Korean", short = "KR", folder_name = "Kr" },
+    { id = "zh-cn", label = "Chinese", short = "CN", folder_name = "Cn" },
+]
+
+[options.dx12]
+label = "DirectX 12"
+description = "Enables DX12 support"
+args = ["-use-d3d12"]
+
+[options.timeout_fix]
+label = "Timeout fix"
+description = "Try enabling this if your game crashes on boot"
+at_install = false
+env = { WINE_ENABLE_TIMEOUT_FIX = "1", UMU_USE_STEAM = "1" }
+
+[editions.global]
+label = "Global"
+config.biz_id = "U5hbdsT9W7"
+
+[editions.china]
+label = "China"
+config.biz_id = "x6znKlJ0xK"
+
+[editions.bilibili]
+extends = "china"
+label = "Bilibili"
+art.icon = "icon-bilibili.png"
+
+[editions.bilibili.config]
+biz_id = "HXAFlmYa17"
+region = "china"
+launcher_id = "xV0f4r1GT0"
+channel = { channel = 14, sub_channel = 0, cps = "zzz_bilibili_pc" }

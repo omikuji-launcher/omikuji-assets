@@ -1,0 +1,19 @@
+schema_version = 3
+gachas = [
+    "genshin",
+    "star-rail",
+    "zzz",
+    "honkai-impact",
+    "petit-planet",
+    "wuwa",
+    "pgr",
+    "endfield",
+    "arknights",
+    "stella-sora",
+    "azur-promilia",
+    "silver-palace",
+    "gf2-exilium",
+    "chaos-zero-nightmare",
+    "epic-seven",
+    "nikke",
+]

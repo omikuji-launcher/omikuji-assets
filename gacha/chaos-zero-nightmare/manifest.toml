@@ -1,0 +1,67 @@
+schema_version = 3
+id = "chaos-zero-nightmare"
+display_name = "Chaos Zero Nightmare"
+
+publisher = "Smilegate"
+module = "stove"
+exe = "bin/ucldr_ChaosZeroNightmare_GL_loader_x64.exe"
+data_folder = "bin"
+runner = "https://dawn.wine/dawn-winery/dwproton"
+
+[env]
+GAMEID = "umu-stovelauncher"
+
+[config]
+game_id = "STOVE_CHAOSZERO"
+cdn = "https://chaoszero-dl.game.onstove.com"
+known_version = 60
+exe_args = ["bin\\ssr-stove-shield.exe"]
+community = "chaoszeronightmare"
+channels = [
+    { language = "en", key = "en", events = 139240, updates = 142421, notices = 139238 },
+    { language = "ja", key = "jp", events = 139266, updates = 142491, notices = 139263 },
+    { language = "ko", key = "kr", events = 139252, updates = 142486, notices = 139250 },
+]
+
+[config.art]
+image = "https://static-pubcomm.onstove.com/live/czn/brand/images/common/bg_main.webp"
+video = "https://static-pubcomm.onstove.com/live/czn/brand/images/common/video/main_desktop.mp4"
+
+[options.stovepipe]
+label = "STOVE sign in"
+required = true
+
+[options.stovepipe.companion]
+name = "stovepipe"
+repo = "https://github.com/omikuji-launcher/omikuji-companions"
+exe = "stovepipe.exe"
+when = "wrap"
+args = ["${game_args}"]
+
+[options.ask-account]
+label = "Ask for the account every time"
+description = "Shows the STOVE sign in on every launch so you can switch accounts"
+env = { STOVEPIPE_ASK = "1" }
+
+[actions.sign_in]
+label = { en = "Sign in", it = "Accedi", es = "Iniciar sesión", pl = "Zaloguj się", ru = "Войти", ja = "サインイン", ko = "로그인", zh_Hans = "登录" }
+color = "secondary"
+
+[actions.sign_in.companion]
+name = "stovepipe"
+repo = "https://github.com/omikuji-launcher/omikuji-companions"
+exe = "stovepipe.exe"
+args = ["--sign-in", "${game_args}"]
+
+[actions.sign_out]
+label = { en = "Sign out", it = "Esci", es = "Cerrar sesión", pl = "Wyloguj się", ru = "Выйти", ja = "サインアウト", ko = "로그아웃", zh_Hans = "退出登录" }
+color = "error"
+
+[actions.sign_out.companion]
+name = "stovepipe"
+repo = "https://github.com/omikuji-launcher/omikuji-companions"
+exe = "stovepipe.exe"
+args = ["--sign-out"]
+
+[editions.global]
+label = "Global"
